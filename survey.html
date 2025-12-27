@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Survey Questions | School Survey</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 750px;
+            margin: 40px auto;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+        .question {
+            margin-bottom: 25px;
+        }
+        textarea {
+            width: 100%;
+            padding: 10px;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+        }
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>School Survey Questions</h2>
+
+    <p><b>Please answer the following questions for the survey honestly:</b></p>
+
+    <form>
+        <div class="question">
+            <p>1. How would you describe the discipline of your school?</p>
+            <input type="radio" name="q1"> Very Disciplined<br>
+            <input type="radio" name="q1"> Fairly Disciplined<br>
+            <input type="radio" name="q1"> Not disciplined at all<br>
+            <input type="radio" name="q1"> Not up to the decorum of a disciplined organisation
+        </div>
+
+        <div class="question">
+            <p>2. Are the teachers of your school hardworking for the students and their school?</p>
+            <input type="radio" name="q2"> Yes<br>
+            <input type="radio" name="q2"> No<br>
+            <input type="radio" name="q2"> Not up to mark<br>
+            <input type="radio" name="q2"> Can't say
+        </div>
+
+        <div class="question">
+            <p>3. How do you feel about the environment of your school? Please give your honest opinion.</p>
+            <textarea rows="4" placeholder="Write your answer here"></textarea>
+        </div>
+
+        <div class="question">
+            <p>4. Do the principal and teachers care about the students? If yes, please provide a good reason why you think so.</p>
+            <textarea rows="4" placeholder="Write your answer here"></textarea>
+        </div>
+
+        <div class="question">
+            <p>5. What are some of the pros and cons of your school? Please answer honestly.</p>
+            <textarea rows="5" placeholder="Write your answer here"></textarea>
+        </div>
+
+        <div class="question">
+            <p>6. Is the principal of your school committed to improving students' personalities and their discipline? Please provide a good answer.</p>
+            <textarea rows="5" maxlength="1000" placeholder="Write your answer here (maximum 1000 words)"></textarea>
+        </div>
+
+        <button type="submit">Submit Survey</button>
+    </form>
+</div>
+
+</body>
+</html>
